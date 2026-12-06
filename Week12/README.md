@@ -9,7 +9,7 @@
 1	2	None	None	5	None
 2	0	None	None	1	None
 3	None	5	1	None	None
-4	None	None	None	None	None
+4	None	None	None	None	None 
 
 
 인접 리스트로 쓰면 0: {1:2, 2:0}, 1: {0:2, 3:5}, 2: {0:0, 3:1}, 3: {1:5, 2:1}, 4: {} 이다.
